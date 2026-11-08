@@ -14,6 +14,7 @@
 | 6 | جولة في هيكل المجلدات | [`blog/`](blog/) | [`ep-006`](../../tree/ep-006/blog) |
 | 7 | الإعدادات وملف ‎.env | [`blog/`](blog/) | [`ep-007`](../../tree/ep-007/blog) |
 | 8 | الواجهة الأمامية: Blade أم Livewire أم React/Vue؟ | [`blog/`](blog/) | [`ep-008`](../../tree/ep-008/blog) |
+| 9 | Starter Kits: بداية جاهزة لتسجيل الدخول | [`shop/`](shop/) | [`ep-009`](../../tree/ep-009/shop) |
 
 ## طريقة الاستخدام
 ```bash
