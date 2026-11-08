@@ -10,6 +10,7 @@
 | 2 | أساسيات PHP الحديثة التي تحتاجها | [`02-modern-php/`](02-modern-php/) | [`ep-002`](../../tree/ep-002/02-modern-php) |
 | 3 | Namespaces و Autoloading و Composer | [`03-namespaces-composer/`](03-namespaces-composer/) | [`ep-003`](../../tree/ep-003/03-namespaces-composer) |
 | 4 | كيف يعمل الويب: الطلب والاستجابة | [`04-request-response/`](04-request-response/) | [`ep-004`](../../tree/ep-004/04-request-response) |
+| 5 | إنشاء أول مشروع Laravel وتشغيله | [`blog/`](blog/) | [`ep-005`](../../tree/ep-005/blog) |
 
 ## طريقة الاستخدام
 ```bash
