@@ -9,3 +9,7 @@ Route::get('/', function () {
 Route::get('/hello', function () {
     return 'Hello from my first Laravel app!';
 });
+
+Route::get('/about', function () {
+    return view('about');
+});

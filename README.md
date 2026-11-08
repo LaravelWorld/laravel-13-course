@@ -11,6 +11,7 @@
 | 3 | Namespaces و Autoloading و Composer | [`03-namespaces-composer/`](03-namespaces-composer/) | [`ep-003`](../../tree/ep-003/03-namespaces-composer) |
 | 4 | كيف يعمل الويب: الطلب والاستجابة | [`04-request-response/`](04-request-response/) | [`ep-004`](../../tree/ep-004/04-request-response) |
 | 5 | إنشاء أول مشروع Laravel وتشغيله | [`blog/`](blog/) | [`ep-005`](../../tree/ep-005/blog) |
+| 6 | جولة في هيكل المجلدات | [`blog/`](blog/) | [`ep-006`](../../tree/ep-006/blog) |
 
 ## طريقة الاستخدام
 ```bash
