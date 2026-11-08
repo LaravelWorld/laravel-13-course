@@ -13,6 +13,7 @@
 | 5 | إنشاء أول مشروع Laravel وتشغيله | [`blog/`](blog/) | [`ep-005`](../../tree/ep-005/blog) |
 | 6 | جولة في هيكل المجلدات | [`blog/`](blog/) | [`ep-006`](../../tree/ep-006/blog) |
 | 7 | الإعدادات وملف ‎.env | [`blog/`](blog/) | [`ep-007`](../../tree/ep-007/blog) |
+| 8 | الواجهة الأمامية: Blade أم Livewire أم React/Vue؟ | [`blog/`](blog/) | [`ep-008`](../../tree/ep-008/blog) |
 
 ## طريقة الاستخدام
 ```bash

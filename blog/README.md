@@ -1,4 +1,4 @@
-# الحلقة 7: الإعدادات وملف ‎.env
+# الحلقة 8: الواجهة الأمامية: Blade أم Livewire أم React/Vue؟
 
 مشروع الدورة الأول. يكبر من حلقة لأخرى، ولكل حلقة وسمها.
 
@@ -32,9 +32,16 @@ php artisan config:clear
 ```
 في الكود نقرأ الإعدادات دائمًا بـ `config('app.name')`، و `env()` تُستخدم داخل ملفات `config/` فقط.
 
+### الحلقة 8: الواجهة الأمامية مع Blade و Vite
+```bash
+curl http://127.0.0.1:8000/posts
+npm run build
+```
+أضفنا صفحة `posts` بقالب Blade، و `{{ }}` يحمي الصفحة من الوسوم تلقائيًا.
+
 - 📘 الدرس المكتوب والاختبار: https://laravelworld.com/roadmaps/laravel-13-course
-- 📖 التوثيق الرسمي: https://laravel.com/docs/13.x/configuration
-- 🔖 الكود كما كان في نهاية الحلقة: الوسم `ep-007`
+- 📖 التوثيق الرسمي: https://laravel.com/docs/13.x/frontend
+- 🔖 الكود كما كان في نهاية الحلقة: الوسم `ep-008`
 
 ---
-*Configuration & the .env File* — Laravel World, دورة Laravel 13 بالعربي (مجانية).
+*Frontend: Blade, Livewire or React/Vue?* — Laravel World, دورة Laravel 13 بالعربي (مجانية).

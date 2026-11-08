@@ -13,3 +13,10 @@ Route::get('/hello', function () {
 Route::get('/about', function () {
     return view('about');
 });
+
+Route::get('/posts', function () {
+    return view('posts', [
+        'title' => 'Latest <b>posts</b>',
+        'posts' => ['Laravel 13', 'Blade', 'Livewire'],
+    ]);
+});
