@@ -1,4 +1,4 @@
-# الحلقة 6: جولة في هيكل المجلدات
+# الحلقة 7: الإعدادات وملف ‎.env
 
 مشروع الدورة الأول. يكبر من حلقة لأخرى، ولكل حلقة وسمها.
 
@@ -19,9 +19,22 @@ curl http://127.0.0.1:8000/about
 ```
 أضفنا مسار `/about` في `routes/web.php` يعرض واجهة `about`.
 
+### الحلقة 7: الإعدادات وملف .env
+غيّرنا اسم التطبيق في ملف `.env` (الملف نفسه لا يُرفع مع الكود لأنه يحمل الأسرار، فلا يظهر تغيير في هذا الوسم):
+```dotenv
+APP_NAME="Laravel World Blog"
+```
+```bash
+php artisan tinker --execute="echo config('app.name');"
+php artisan about --only=environment
+php artisan config:cache     # على الخادم
+php artisan config:clear
+```
+في الكود نقرأ الإعدادات دائمًا بـ `config('app.name')`، و `env()` تُستخدم داخل ملفات `config/` فقط.
+
 - 📘 الدرس المكتوب والاختبار: https://laravelworld.com/roadmaps/laravel-13-course
-- 📖 التوثيق الرسمي: https://laravel.com/docs/13.x/structure
-- 🔖 الكود كما كان في نهاية الحلقة: الوسم `ep-006`
+- 📖 التوثيق الرسمي: https://laravel.com/docs/13.x/configuration
+- 🔖 الكود كما كان في نهاية الحلقة: الوسم `ep-007`
 
 ---
-*A Tour of the Directory Structure* — Laravel World, دورة Laravel 13 بالعربي (مجانية).
+*Configuration & the .env File* — Laravel World, دورة Laravel 13 بالعربي (مجانية).
