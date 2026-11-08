@@ -6,6 +6,7 @@
 | الحلقة | العنوان | المجلد | الوسم |
 |---|---|---|---|
 | 0 | مقدمة الدورة: ابدأ من هنا | [`hello-world/`](hello-world/) | [`ep-000`](../../tree/ep-000/hello-world) |
+| 1 | تجهيز بيئة العمل: PHP و Composer و Laravel Installer | [`01-setup/`](01-setup/) | [`ep-001`](../../tree/ep-001/01-setup) |
 
 ## طريقة الاستخدام
 ```bash
