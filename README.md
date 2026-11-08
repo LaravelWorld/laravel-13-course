@@ -8,6 +8,7 @@
 | 0 | مقدمة الدورة: ابدأ من هنا | [`hello-world/`](hello-world/) | [`ep-000`](../../tree/ep-000/hello-world) |
 | 1 | تجهيز بيئة العمل: PHP و Composer و Laravel Installer | [`01-setup/`](01-setup/) | [`ep-001`](../../tree/ep-001/01-setup) |
 | 2 | أساسيات PHP الحديثة التي تحتاجها | [`02-modern-php/`](02-modern-php/) | [`ep-002`](../../tree/ep-002/02-modern-php) |
+| 3 | Namespaces و Autoloading و Composer | [`03-namespaces-composer/`](03-namespaces-composer/) | [`ep-003`](../../tree/ep-003/03-namespaces-composer) |
 
 ## طريقة الاستخدام
 ```bash
